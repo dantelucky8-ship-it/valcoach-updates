@@ -1,8 +1,7 @@
 {
- "v": "0.2.1",
+ "v": "0.2.2",
  "shell": "0.2.0",
  "notes": [
-  "The app is called ValCoach everywhere now",
-  "First update that installs itself"
+  "ValCoach gets its own place in the taskbar"
  ]
 }
