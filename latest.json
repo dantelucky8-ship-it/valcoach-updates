@@ -1,5 +1,8 @@
 {
- "v": "0.2.0",
+ "v": "0.2.1",
  "shell": "0.2.0",
- "notes": []
+ "notes": [
+  "The app is called ValCoach everywhere now",
+  "First update that installs itself"
+ ]
 }
