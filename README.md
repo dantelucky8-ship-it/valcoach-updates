@@ -21,4 +21,8 @@ Your replays are read on your own PC and are never uploaded. ValCoach never touc
 
 Things can break. Report problems under **Issues** on this page.
 
+## Copyright
+
+Copyright (c) 2026 dantelucky8-ship-it. All rights reserved. You may use ValCoach for free, but you may not copy, change or re-upload it. Sharing a link to this page is fine. See [LICENSE](LICENSE).
+
 ValCoach isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
