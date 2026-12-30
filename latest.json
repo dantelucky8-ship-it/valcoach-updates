@@ -1,9 +1,11 @@
 {
- "v": "0.3.0",
+ "v": "0.4.0",
  "shell": "0.2.0",
  "notes": [
-  "Your first-person view has hands, the gun you really held and a knife",
-  "Bullets show recoil and muzzle flash, and snipers have a scope",
-  "Clearer advice when you shoot before you have stopped"
+  "The first-person view has real 3D maps now: walls, boxes, floors, light and shadow on 9 maps",
+  "Your searches are saved. Star the players you want to keep and delete the rest",
+  "It tells you when a lurker killed you, where he came from, and if anybody was watching or had a trip there",
+  "It says when no teammate was close enough to trade you",
+  "Fixed: players who left and came back were missing from the map"
  ]
 }
