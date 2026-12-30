@@ -1,7 +1,8 @@
 {
- "v": "0.2.2",
+ "v": "0.2.3",
  "shell": "0.2.0",
  "notes": [
-  "ValCoach gets its own place in the taskbar"
+  "ValCoach has an icon by the clock, next to the other apps",
+  "Closing the window keeps it there. You can change that in Settings, Start"
  ]
 }
