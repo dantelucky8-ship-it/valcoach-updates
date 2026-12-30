@@ -1,11 +1,9 @@
 {
- "v": "0.4.1",
+ "v": "0.4.2",
  "shell": "0.2.0",
  "notes": [
-  "The first-person view has real 3D maps now: walls, boxes, floors, light and shadow on 9 maps",
-  "Your searches are saved. Star the players you want to keep and delete the rest",
-  "It tells you when a lurker killed you, where he came from, and if anybody was watching or had a trip there",
-  "You can leave a review, in the new Review tab",
-  "Fixed: players who left and came back were missing from the map"
+  "3D maps fixed: nobody gets shot from inside a wall anymore. Checked against 50,000 real bullets",
+  "A small map in the first-person view shows where you are, where he is and what the places are called",
+  "Cleaner walls and floors"
  ]
 }
