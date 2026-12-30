@@ -1,8 +1,9 @@
 {
- "v": "0.2.3",
+ "v": "0.3.0",
  "shell": "0.2.0",
  "notes": [
-  "ValCoach has an icon by the clock, next to the other apps",
-  "Closing the window keeps it there. You can change that in Settings, Start"
+  "Your first-person view has hands, the gun you really held and a knife",
+  "Bullets show recoil and muzzle flash, and snipers have a scope",
+  "Clearer advice when you shoot before you have stopped"
  ]
 }
