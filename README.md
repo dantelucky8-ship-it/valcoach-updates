@@ -15,7 +15,7 @@ The app updates itself. Every update is signed, and the app refuses anything tha
 
 ## Privacy
 
-Your replays are read on your own PC and are never uploaded. ValCoach never touches the Valorant game itself. It has no ads and no tracking. It only asks HenrikDev for names, ranks and games, valorant-api.com for pictures, and GitHub for new versions.
+Your replays are read on your own PC and are never uploaded. ValCoach never touches the Valorant game itself. It has no ads and no tracking. It only asks HenrikDev for names, ranks and games, valorant-api.com for pictures and the skin list, Riot's own video server when you open a skin video, and GitHub for new versions. The skins you add to your inventory stay on your PC.
 
 ## This is a test version
 

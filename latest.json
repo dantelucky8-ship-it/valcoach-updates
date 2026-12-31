@@ -1,9 +1,10 @@
 {
- "v": "0.4.2",
+ "v": "0.5.0",
  "shell": "0.2.0",
  "notes": [
-  "3D maps fixed: nobody gets shot from inside a wall anymore. Checked against 50,000 real bullets",
-  "A small map in the first-person view shows where you are, where he is and what the places are called",
-  "Cleaner walls and floors"
+  "Skin inventory: add the skins you have and see what they cost all together",
+  "Every skin in the game with its price, Battle Pass, colours and videos",
+  "New tabs: Habits against your lobby, Kill map and Timing",
+  "What people play, Premier teams, your group, crosshair builder and guess the rank"
  ]
 }
