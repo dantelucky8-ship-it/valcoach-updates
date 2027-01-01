@@ -1,9 +1,9 @@
 {
- "v": "0.5.1",
+ "v": "0.5.2",
  "shell": "0.2.0",
  "notes": [
-  "Match MVP (gold) and Team MVP (silver) on every game, by performance score",
-  "Your place in the lobby next to the agent in every other game, bronze for 3rd",
-  "Performance score in the match list"
+  "The MVP badge is next to the agent and no longer covers the score",
+  "All acts now loads every game, and shows how far it is",
+  "Wider pages on big screens"
  ]
 }
