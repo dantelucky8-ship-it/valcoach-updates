@@ -1,10 +1,9 @@
 {
- "v": "0.5.0",
+ "v": "0.5.1",
  "shell": "0.2.0",
  "notes": [
-  "Skin inventory: add the skins you have and see what they cost all together",
-  "Every skin in the game with its price, Battle Pass, colours and videos",
-  "New tabs: Habits against your lobby, Kill map and Timing",
-  "What people play, Premier teams, your group, crosshair builder and guess the rank"
+  "Match MVP (gold) and Team MVP (silver) on every game, by performance score",
+  "Your place in the lobby next to the agent in every other game, bronze for 3rd",
+  "Performance score in the match list"
  ]
 }
